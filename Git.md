@@ -1,5 +1,3 @@
-***
-### **Git**
 
 sudo apt-git install git
 
@@ -138,7 +136,7 @@ github使用:
 		Git支持多种协议，包括https，但通过ssh支持的原生git协议速度最快。
 
 
- ## 分支管理
+## 分支管理
 
 创建并切换分支:
 
