@@ -1,3 +1,5 @@
+
+***
 ### **Git**
 
 sudo apt-git install git
@@ -52,7 +54,6 @@ $rm readme.txt
 		$git rm ; $git commit
 	2.删错了:
 		$git checkout --readme.test #用版本库的版本替换工作区的版本
-
 
 ## 远程仓库
 github使用:
