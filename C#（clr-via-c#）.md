@@ -7,8 +7,13 @@ CLR(公共语言运行库,**Common Language Runtime**)和Java虚拟机一样也�
 managed module 是一个可移植执行体(PE32/PE32+ protable executeable)文件  
 managed 程序集总是利用 DEP(data execution prevention)和 ASLR(address space layout randomization)来增强整个系统的安全性。     
 Intermediate language 中间语言 汇编器    
-编译源代码文件的过程：C#源代码文件 ———— C#编译器 ———— managed module(中间语言和元数据)
-
+编译源代码文件的过程：C#源代码文件 ———— C#编译器 ———— managed module(中间语言和元数据)  
+ps：本地编译代码器(native code compiler)面向特定CPU架构。面向CLR的编译器编译源代码后生成IL+元数据，CLR将IL编译成本地CPU指令  
+托管模块的组成部分：  
+* PE32/PE32+头：
+* CLR头  
+* 元数据(metadata)  
+* IL代码  
 
 
 
