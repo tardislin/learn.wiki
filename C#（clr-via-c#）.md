@@ -10,10 +10,16 @@ Intermediate language 中间语言 汇编器
 编译源代码文件的过程：C#源代码文件 ———— C#编译器 ———— managed module(中间语言和元数据)  
 ps：本地编译代码器(native code compiler)面向特定CPU架构。面向CLR的编译器编译源代码后生成IL+元数据，CLR将IL编译成本地CPU指令  
 托管模块的组成部分：  
-* PE32/PE32+头：
-* CLR头  
-* 元数据(metadata)  
+* PE32/PE32+头：规定在什么win版本上运行，标识文件类型(GUI CUI DLL)  
+* CLR头:CLR版本 flag main方法 methodDef token 强名称  
+* 元数据(metadata)：两个类型的表：1描述源代码中定义的类型和成员，描述源代码引用的类型和成员
 * IL代码  
+C#:安装CLR  
+## 将托管模块合并成程序集，加载CLR   
+CLR不和模块工作，是与程序集(assembly)：是一个或多个模块/资源文件的逻辑性分组，相当于一个组件     
+安装.NET Framework 其.net framework SDK提供了 CLRVer.exe,能列出使用CLR版本(-all命令行开关)  
 
+
+ 
 
 
